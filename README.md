@@ -28,3 +28,6 @@ Repository ini dibuat untuk memenuhi kegiatan praktikum mata kuliah Rekayasa Per
 ## Kesimpulan
 Melalui praktikum ini, mahasiswa dapat memahami penggunaan Git dan GitHub untuk mengelola file serta bekerja sama dalam pengembangan perangkat lunak.
 
+
+BERHASILLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
+
